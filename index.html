@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>اختبار - 100 سؤال (اختيار من متعدد)</title>
+  <style>
+    /* عام */
+    :root{
+      --main-font: "Noto Naskh Arabic", "Helvetica Neue", Arial, sans-serif;
+      --q-font-size: 20px;
+      --opt-font-size: 18px;
+      --line-gap: 1.6;
+      --wide: 900px;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap');
+
+    html,body{
+      height:100%;
+      margin:0;
+      padding:20px;
+      background:#f7f7f7;
+      font-family: var(--main-font);
+      direction: rtl;
+      text-align: right;
+      color:#111;
+    }
+
+    .page{
+      max-width:var(--wide);
+      margin:0 auto;
+      background:#fff;
+      padding:28px 36px;
+      box-shadow:0 4px 18px rgba(0,0,0,0.06);
+      border-radius:8px;
+    }
+
+    h1{
+      font-size:28px;
+      margin:0 0 8px 0;
+    }
+    p.lead{
+      margin:4px 0 18px 0;
+      color:#444;
+    }
+
+    ol.questions{
+      counter-reset: q;
+      padding:0;
+      margin:0;
+    }
+
+    li.q{
+      list-style:none;
+      margin:18px 0;
+      padding:12px 14px;
+      border-radius:6px;
+      background:linear-gradient(180deg,#ffffff,#fbfbfb);
+      border:1px solid #eee;
+    }
+
+    .qtext{
+      display:block;
+      font-size:var(--q-font-size);
+      line-height:var(--line-gap);
+      margin-bottom:8px;
+      font-weight:600;
+    }
+
+    .opts{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      margin-top:6px;
+    }
+
+    .opt{
+      font-size:var(--opt-font-size);
+      padding:8px 10px;
+      border-radius:6px;
+      border:1px solid #e6e6e6;
+      background:#fff;
+    }
+
+    .opt span.label{
+      display:inline-block;
+      min-width:36px;
+      text-align:center;
+      background:#f0f0f0;
+      border-radius:4px;
+      padding:2px 6px;
+      margin-left:10px;
+      font-weight:700;
+    }
+
+    /* طباعة */
+    @media print{
+      body{padding:0; background:#fff}
+      .page{box-shadow:none; border:none; margin:0; border-radius:0; width:100%}
+      .opt{page-break-inside:avoid}
+    }
+
+    /* استجابة */
+    @media (max-width:720px){
+      :root{--q-font-size:18px; --opt-font-size:16px; --wide:100%}
+      .page{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>اختبار: 100 سؤال اختيار من متعدد</h1>
+    <p class="lead">المستوى: متوسط — ضع دائرة حول الحرف الصحيح (أ، ب، ج، د)</p>
+
+    <ol class="questions">
+      <!-- 1 -->
+      <li class="q">
+        <div class="qtext">1. الصيغة العامة للسكريات الأحادية هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> CnH2n</div>
+          <div class="opt"><span class="label">ب</span> (CH₂O)n</div>
+          <div class="opt"><span class="label">ج</span> CnH2n+2</div>
+          <div class="opt"><span class="label">د</span> C6H12O6</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">2. الوحدة البنائية للنشا هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الفركتوز</div>
+          <div class="opt"><span class="label">ب</span> الغلوكوز</div>
+          <div class="opt"><span class="label">ج</span> الغالاكتوز</div>
+          <div class="opt"><span class="label">د</span> السليولوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">3. السكروز يتكون من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غلوكوز + غلوكوز</div>
+          <div class="opt"><span class="label">ب</span> غلوكوز + فركتوز</div>
+          <div class="opt"><span class="label">ج</span> غلوكوز + غالاكتوز</div>
+          <div class="opt"><span class="label">د</span> فركتوز + فركتوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">4. أيّ مما يلي يُعدّ سكرًا ثنائيًا؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأميلوز</div>
+          <div class="opt"><span class="label">ب</span> السليولوز</div>
+          <div class="opt"><span class="label">ج</span> اللاكتوز</div>
+          <div class="opt"><span class="label">د</span> الجلايكوجين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">5. نسبة الأميلوز في النشا النباتي هي تقريبًا:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> 10–20%</div>
+          <div class="opt"><span class="label">ب</span> 20–30%</div>
+          <div class="opt"><span class="label">ج</span> 30–40%</div>
+          <div class="opt"><span class="label">د</span> 5%</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">6. السكر الموجود في حليب الأم هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السكروز</div>
+          <div class="opt"><span class="label">ب</span> اللاكتوز</div>
+          <div class="opt"><span class="label">ج</span> الفركتوز</div>
+          <div class="opt"><span class="label">د</span> السليولوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">7. السليولوز يتميز بأنه:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> متفرّع جدًا</div>
+          <div class="opt"><span class="label">ب</span> غير متفرع</div>
+          <div class="opt"><span class="label">ج</span> يذوب في الماء</div>
+          <div class="opt"><span class="label">د</span> يخزن في الكبد</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">8. الجلايكوجين يُخزن في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأوراق</div>
+          <div class="opt"><span class="label">ب</span> العظام</div>
+          <div class="opt"><span class="label">ج</span> الكبد والعضلات</div>
+          <div class="opt"><span class="label">د</span> البلازما</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">9. الرابطة بين السكريات الأحادية هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> ببتيدية</div>
+          <div class="opt"><span class="label">ب</span> فوسفاتية</div>
+          <div class="opt"><span class="label">ج</span> أيونية</div>
+          <div class="opt"><span class="label">د</span> غلايكوسيدية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">10. الغلوكوز يُعدّ:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سكرًا ثنائيًا</div>
+          <div class="opt"><span class="label">ب</span> سكرًا ثلاثيًا</div>
+          <div class="opt"><span class="label">ج</span> سكرًا أحاديًا</div>
+          <div class="opt"><span class="label">د</span> عديد سكاريد</div>
+        </div>
+      </li>
+
+      <!-- 11-20 -->
+      <li class="q">
+        <div class="qtext">11. الفركتوز يتكون من سلسلة مكوّنة من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> 4 ذرات كربون</div>
+          <div class="opt"><span class="label">ب</span> 5 ذرات كربون</div>
+          <div class="opt"><span class="label">ج</span> 6 ذرات كربون</div>
+          <div class="opt"><span class="label">د</span> 7 ذرات كربون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">12. مثال على السكريات المتعددة هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السكروز</div>
+          <div class="opt"><span class="label">ب</span> اللاكتوز</div>
+          <div class="opt"><span class="label">ج</span> السليولوز</div>
+          <div class="opt"><span class="label">د</span> الفركتوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">13. الأميلوز يتميز بأنه:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> كثير التفرّع</div>
+          <div class="opt"><span class="label">ب</span> قليل التفرع</div>
+          <div class="opt"><span class="label">ج</span> غير متفرع</div>
+          <div class="opt"><span class="label">د</span> حلقي دائمًا</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">14. النشا يوجد في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الحيوانات فقط</div>
+          <div class="opt"><span class="label">ب</span> النباتات فقط</div>
+          <div class="opt"><span class="label">ج</span> البكتيريا فقط</div>
+          <div class="opt"><span class="label">د</span> الحيوانات والنباتات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">15. رابطة الغلايكوسيد تنتج عن:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> إضافة ماء</div>
+          <div class="opt"><span class="label">ب</span> نزع ماء</div>
+          <div class="opt"><span class="label">ج</span> إضافة بروتين</div>
+          <div class="opt"><span class="label">د</span> اتحاد دهون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">16. السليولوز يدخل في تركيب:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الجدران الخلوية النباتية</div>
+          <div class="opt"><span class="label">ب</span> الجلايكوجين</div>
+          <div class="opt"><span class="label">ج</span> البلاستيدات</div>
+          <div class="opt"><span class="label">د</span> الغشاء البلازمي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">17. السكريات الأحادية تتصف بأنها:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غير ذائبة في الماء</div>
+          <div class="opt"><span class="label">ب</span> محبّة للماء</div>
+          <div class="opt"><span class="label">ج</span> كارهة للماء</div>
+          <div class="opt"><span class="label">د</span> غير عضوية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">18. اللاكتوز يتكوّن من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غلوكوز + فركتوز</div>
+          <div class="opt"><span class="label">ب</span> غلوكوز + غالاكتوز</div>
+          <div class="opt"><span class="label">ج</span> غلوكوز + غلوكوز</div>
+          <div class="opt"><span class="label">د</span> غالاكتوز + فركتوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">19. السكريات المتعددة تُعدّ:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> طاقة سريعة</div>
+          <div class="opt"><span class="label">ب</span> طاقة بطيئة</div>
+          <div class="opt"><span class="label">ج</span> طاقة حرارية فقط</div>
+          <div class="opt"><span class="label">د</span> ليست مصدرًا للطاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">20. أي مما يلي يتحلل بسرعة أكبر؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السليولوز</div>
+          <div class="opt"><span class="label">ب</span> الأميلوبكتين</div>
+          <div class="opt"><span class="label">ج</span> الأميلوز</div>
+          <div class="opt"><span class="label">د</span> الجلايكوجين</div>
+        </div>
+      </li>
+
+      <!-- 21-40 البروتينات -->
+      <li class="q">
+        <div class="qtext">21. الوحدة البنائية للبروتين هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> النيوكليوتيد</div>
+          <div class="opt"><span class="label">ب</span> الحمض الأميني</div>
+          <div class="opt"><span class="label">ج</span> الليبيد</div>
+          <div class="opt"><span class="label">د</span> السكريد</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">22. الرابطة بين الأحماض الأمينية هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> هيدروجينية</div>
+          <div class="opt"><span class="label">ب</span> ببتيدية</div>
+          <div class="opt"><span class="label">ج</span> كبريتيدية</div>
+          <div class="opt"><span class="label">د</span> غلايكوسيدية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">23. المجموعة التي تميّز حمضًا أمينيًا عن آخر هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأمين</div>
+          <div class="opt"><span class="label">ب</span> الكربوكسيل</div>
+          <div class="opt"><span class="label">ج</span> الهيدروجين</div>
+          <div class="opt"><span class="label">د</span> السلسلة الجانبية (R)</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">24. المستوى البنائي الذي يعتمد كليًا على تسلسل الأحماض الأمينية هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأولي</div>
+          <div class="opt"><span class="label">ب</span> الثانوي</div>
+          <div class="opt"><span class="label">ج</span> الثلاثي</div>
+          <div class="opt"><span class="label">د</span> الرباعي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">25. الكولاجين يُعدّ:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> بروتينًا كرويًا</div>
+          <div class="opt"><span class="label">ب</span> بروتينًا بنائيًا</div>
+          <div class="opt"><span class="label">ج</span> إنزيمًا</div>
+          <div class="opt"><span class="label">د</span> سكرًا</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">26. إنزيمات الهضم مثال على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> بروتينات بنائية</div>
+          <div class="opt"><span class="label">ب</span> بروتينات وظيفية</div>
+          <div class="opt"><span class="label">ج</span> سكريات</div>
+          <div class="opt"><span class="label">د</span> دهون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">27. الغلايسين يتميز بأنه يحتوي على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> ذرة هيدروجين بدل سلسلة جانبية</div>
+          <div class="opt"><span class="label">ب</span> حلقة عطرية</div>
+          <div class="opt"><span class="label">ج</span> مجموعتين كربوكسيل</div>
+          <div class="opt"><span class="label">د</span> ذرة كبريت</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">28. الروابط التي تثبت حلزون ألفا هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> أيونية</div>
+          <div class="opt"><span class="label">ب</span> هيدروجينية</div>
+          <div class="opt"><span class="label">ج</span> كبريتيدية</div>
+          <div class="opt"><span class="label">د</span> تساهمية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">29. البروتين يفقد وظيفته عند:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> تبريده</div>
+          <div class="opt"><span class="label">ب</span> تعريضه لحرارة عالية جدًا</div>
+          <div class="opt"><span class="label">ج</span> زيادة تركيز الماء</div>
+          <div class="opt"><span class="label">د</span> زيادة الغلوكوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">30. الهيموغلوبين مثال على تركيب:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> أحادي</div>
+          <div class="opt"><span class="label">ب</span> ثنائي</div>
+          <div class="opt"><span class="label">ج</span> ثلاثي</div>
+          <div class="opt"><span class="label">د</span> رباعي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">31. المستوى البنائي الذي يشمل طيّ ثلاثي الأبعاد هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأولي</div>
+          <div class="opt"><span class="label">ب</span> الثانوي</div>
+          <div class="opt"><span class="label">ج</span> الثلاثي</div>
+          <div class="opt"><span class="label">د</span> الرباعي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">32. الكيراتين يوجد في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الدم</div>
+          <div class="opt"><span class="label">ب</span> الشعر</div>
+          <div class="opt"><span class="label">ج</span> البلازما</div>
+          <div class="opt"><span class="label">د</span> الكبد</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">33. الحمض الأميني الأساسي هو الذي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> يصنعه الجسم</div>
+          <div class="opt"><span class="label">ب</span> لا يصنعه الجسم</div>
+          <div class="opt"><span class="label">ج</span> يوجد فقط في النباتات</div>
+          <div class="opt"><span class="label">د</span> يوجد فقط في الدهون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">34. مثال على سكر يرتبط ببروتين مكوّنًا غلايكوبروتين:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الفركتوز</div>
+          <div class="opt"><span class="label">ب</span> الغلوكوز</div>
+          <div class="opt"><span class="label">ج</span> الغالاكتوز</div>
+          <div class="opt"><span class="label">د</span> السليولوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">35. الروابط التي تثبت التركيب الثلاثي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الببتيدية فقط</div>
+          <div class="opt"><span class="label">ب</span> الهيدروجينية فقط</div>
+          <div class="opt"><span class="label">ج</span> أيونية وهيدروجينية وكبريتيدية</div>
+          <div class="opt"><span class="label">د</span> دون روابط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">36. البنية الرباعية تتطلب:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سلسلة ببتيد واحدة</div>
+          <div class="opt"><span class="label">ب</span> سلسلتين أو أكثر</div>
+          <div class="opt"><span class="label">ج</span> سكرين</div>
+          <div class="opt"><span class="label">د</span> دهون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">37. الكولاجين يتكون من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سلسلة واحدة</div>
+          <div class="opt"><span class="label">ب</span> سلسلتين</div>
+          <div class="opt"><span class="label">ج</span> ثلاث سلاسل</div>
+          <div class="opt"><span class="label">د</span> أربع سلاسل</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">38. البروتينات الكروية تتميز بأنها:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غير ذائبة</div>
+          <div class="opt"><span class="label">ب</span> ذائبة في الماء</div>
+          <div class="opt"><span class="label">ج</span> ثابتة فقط في الحرارة</div>
+          <div class="opt"><span class="label">د</span> غير وظيفية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">39. البروتينات البنائية وظيفتها:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> تحفيز التفاعلات</div>
+          <div class="opt"><span class="label">ب</span> إعطاء القوة والدعم</div>
+          <div class="opt"><span class="label">ج</span> نقل الأكسجين</div>
+          <div class="opt"><span class="label">د</span> تخزين الطاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">40. الإنزيمات تتأثر بـ:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الصوت</div>
+          <div class="opt"><span class="label">ب</span> الضوء</div>
+          <div class="opt"><span class="label">ج</span> الحرارة و الـ pH</div>
+          <div class="opt"><span class="label">د</span> الحركة</div>
+        </div>
+      </li>
+
+      <!-- 41-55 الليبيدات -->
+      <li class="q">
+        <div class="qtext">41. الدهون الثلاثية تتكون من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> 2 أحماض دهنية + غليسرول</div>
+          <div class="opt"><span class="label">ب</span> 3 أحماض دهنية + غليسرول</div>
+          <div class="opt"><span class="label">ج</span> 1 حمض دهني + 3 غليسرول</div>
+          <div class="opt"><span class="label">د</span> 3 سكريات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">42. الفوسفوليبيدات تحتوي على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> رأس كاره للماء</div>
+          <div class="opt"><span class="label">ب</span> رأس محب للماء</div>
+          <div class="opt"><span class="label">ج</span> رأس محب للماء وذيل كاره</div>
+          <div class="opt"><span class="label">د</span> رأسين كارهين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">43. الستيرويد الذي يدخل في تركيب الأغشية هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> اللاكتوز</div>
+          <div class="opt"><span class="label">ب</span> الكولسترول</div>
+          <div class="opt"><span class="label">ج</span> الفركتوز</div>
+          <div class="opt"><span class="label">د</span> الغلوكوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">44. الأحماض الدهنية غير المشبعة تحتوي على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> روابط تساهمية</div>
+          <div class="opt"><span class="label">ب</span> روابط مزدوجة</div>
+          <div class="opt"><span class="label">ج</span> روابط أحادية</div>
+          <div class="opt"><span class="label">د</span> روابط ببتيدية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">45. الليبيدات:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غير ذائبة في الماء</div>
+          <div class="opt"><span class="label">ب</span> ذائبة في الماء</div>
+          <div class="opt"><span class="label">ج</span> لا عضوية</div>
+          <div class="opt"><span class="label">د</span> عبارة عن بروتينات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">46. الدهون النباتية غالبًا تكون:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> صلبة</div>
+          <div class="opt"><span class="label">ب</span> سائلة</div>
+          <div class="opt"><span class="label">ج</span> متبلورة</div>
+          <div class="opt"><span class="label">د</span> غير طبيعية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">47. الستيرويدات تُعد نوعًا من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السكريات</div>
+          <div class="opt"><span class="label">ب</span> البروتينات</div>
+          <div class="opt"><span class="label">ج</span> الأحماض النووية</div>
+          <div class="opt"><span class="label">د</span> الليبيدات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">48. الدهون تُعد مخزونًا للطاقة لأنها:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> قليلة السعرات</div>
+          <div class="opt"><span class="label">ب</span> عالية السعرات</div>
+          <div class="opt"><span class="label">ج</span> غنية بالفوسفات</div>
+          <div class="opt"><span class="label">د</span> غنية بالنيتروجين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">49. الليبيدات المعقدة تتضمن:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الدهون البسيطة</div>
+          <div class="opt"><span class="label">ب</span> الستيرويدات</div>
+          <div class="opt"><span class="label">ج</span> الفوسفوليبيدات</div>
+          <div class="opt"><span class="label">د</span> الفيتامينات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">50. الليبيدات تدخل في بناء:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">ب</span> الغشاء البلازمي</div>
+          <div class="opt"><span class="label">ج</span> النواة</div>
+          <div class="opt"><span class="label">د</span> الريبوسوم</div>
+        </div>
+      </li>
+
+      <!-- 56-70 الأحماض النووية -->
+      <li class="q">
+        <div class="qtext">56. الوحدة البنائية للحمض النووي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> حمض أميني</div>
+          <div class="opt"><span class="label">ب</span> نيوكليوتيد</div>
+          <div class="opt"><span class="label">ج</span> غلوكوز</div>
+          <div class="opt"><span class="label">د</span> بروتين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">57. القاعدة التي توجد في RNA فقط:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الأدينين</div>
+          <div class="opt"><span class="label">ب</span> اليوراسيل</div>
+          <div class="opt"><span class="label">ج</span> الغوانين</div>
+          <div class="opt"><span class="label">د</span> السايتوسين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">58. الروابط بين قواعد DNA هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> أيونية</div>
+          <div class="opt"><span class="label">ب</span> تساهمية</div>
+          <div class="opt"><span class="label">ج</span> هيدروجينية</div>
+          <div class="opt"><span class="label">د</span> ببتيدية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">59. السكر الموجود في DNA هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> رايبوز</div>
+          <div class="opt"><span class="label">ب</span> ديوكسي رايبوز</div>
+          <div class="opt"><span class="label">ج</span> سكروز</div>
+          <div class="opt"><span class="label">د</span> غلوكوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">60. الشريطان في DNA يتخذان شكل:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سلم</div>
+          <div class="opt"><span class="label">ب</span> خط مستقيم</div>
+          <div class="opt"><span class="label">ج</span> حلزون مزدوج</div>
+          <div class="opt"><span class="label">د</span> دائرة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">61. عدد الروابط بين A و T هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> واحدة</div>
+          <div class="opt"><span class="label">ب</span> اثنتان</div>
+          <div class="opt"><span class="label">ج</span> ثلاث</div>
+          <div class="opt"><span class="label">د</span> أربع</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">62. عدد الروابط بين G و C هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> واحدة</div>
+          <div class="opt"><span class="label">ب</span> اثنتان</div>
+          <div class="opt"><span class="label">ج</span> ثلاث</div>
+          <div class="opt"><span class="label">د</span> أربع</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">63. النيوكليوتيد يحتوي على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سكر + قاعدة</div>
+          <div class="opt"><span class="label">ب</span> فوسفات + قاعدة</div>
+          <div class="opt"><span class="label">ج</span> سكر + قاعدة + فوسفات</div>
+          <div class="opt"><span class="label">د</span> قاعدة فقط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">64. وظيفة mRNA هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> نقل الطاقة</div>
+          <div class="opt"><span class="label">ب</span> حمل الأحماض الأمينية</div>
+          <div class="opt"><span class="label">ج</span> حمل الشيفرة من DNA</div>
+          <div class="opt"><span class="label">د</span> بناء الرايبوسوم</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">65. الترجمة تحدث في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> النواة</div>
+          <div class="opt"><span class="label">ب</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">ج</span> الميتوكوندريا</div>
+          <div class="opt"><span class="label">د</span> الغشاء البلازمي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">66. DNA يوجد في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الرايبوسومات</div>
+          <div class="opt"><span class="label">ب</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">ج</span> النواة</div>
+          <div class="opt"><span class="label">د</span> الغشاء البلازمي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">67. القاعدة المكملة للغوانين هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> أدينين</div>
+          <div class="opt"><span class="label">ب</span> سايتوسين</div>
+          <div class="opt"><span class="label">ج</span> ثايمين</div>
+          <div class="opt"><span class="label">د</span> يوراسيل</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">68. الشيفرة الوراثية موجودة في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الليبيدات</div>
+          <div class="opt"><span class="label">ب</span> البروتينات</div>
+          <div class="opt"><span class="label">ج</span> DNA</div>
+          <div class="opt"><span class="label">د</span> الدهون</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">69. عملية تضاعف DNA تحدث في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الطور البيني</div>
+          <div class="opt"><span class="label">ب</span> الطور التمهيدي</div>
+          <div class="opt"><span class="label">ج</span> الطور الانفصالي</div>
+          <div class="opt"><span class="label">د</span> الطور النهائي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">70. وظيفة tRNA هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> حمل الشيفرة</div>
+          <div class="opt"><span class="label">ب</span> حمل الأحماض الأمينية</div>
+          <div class="opt"><span class="label">ج</span> تصنيع ATP</div>
+          <div class="opt"><span class="label">د</span> تفكيك البروتين</div>
+        </div>
+      </li>
+
+      <!-- 71-100 الإنزيمات و ATP والتفاعلات -->
+      <li class="q">
+        <div class="qtext">71. الإنزيمات تعمل على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> زيادة طاقة التنشيط</div>
+          <div class="opt"><span class="label">ب</span> خفض طاقة التنشيط</div>
+          <div class="opt"><span class="label">ج</span> زيادة الحرارة</div>
+          <div class="opt"><span class="label">د</span> استهلاك الطاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">72. الموقع النشط في الإنزيم هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> مكان التثبيط</div>
+          <div class="opt"><span class="label">ب</span> مكان ارتباط الركاز</div>
+          <div class="opt"><span class="label">ج</span> مكان ارتباط الماء</div>
+          <div class="opt"><span class="label">د</span> مكان تخزين الطاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">73. الإنزيمات تتكون من:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> بروتينات</div>
+          <div class="opt"><span class="label">ب</span> سكريات</div>
+          <div class="opt"><span class="label">ج</span> دهون</div>
+          <div class="opt"><span class="label">د</span> أحماض دهنية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">74. درجة الحرارة العالية تؤدي إلى:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> زيادة نشاط الإنزيم</div>
+          <div class="opt"><span class="label">ب</span> ثبات شكل الإنزيم</div>
+          <div class="opt"><span class="label">ج</span> تعطّل الإنزيم</div>
+          <div class="opt"><span class="label">د</span> زيادة الركاز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">75. تثبيط تنافسي يحدث عندما:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> ترتبط المادة بالموقع النشط</div>
+          <div class="opt"><span class="label">ب</span> ترتبط المادة بالموقع التنظيمي</div>
+          <div class="opt"><span class="label">ج</span> يقل تركيز الركاز</div>
+          <div class="opt"><span class="label">د</span> يزيد pH</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">76. ATP يرمز إلى:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> أدينوسين أحادي الفوسفات</div>
+          <div class="opt"><span class="label">ب</span> أدينوسين ثنائي الفوسفات</div>
+          <div class="opt"><span class="label">ج</span> أدينوسين ثلاثي الفوسفات</div>
+          <div class="opt"><span class="label">د</span> أدينين فوسفات</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">77. يتحلل ATP إلى:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> AMP + طاقة</div>
+          <div class="opt"><span class="label">ب</span> ADP + طاقة</div>
+          <div class="opt"><span class="label">ج</span> ماء + طاقة</div>
+          <div class="opt"><span class="label">د</span> O₂ + طاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">78. الطاقة تُخزن في ATP في الروابط:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> بين القاعدة والسكر</div>
+          <div class="opt"><span class="label">ب</span> بين السكر والفوسفات</div>
+          <div class="opt"><span class="label">ج</span> بين مجموعات الفوسفات</div>
+          <div class="opt"><span class="label">د</span> في القاعدة النيتروجينية</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">79. التنفس الخلوي مثال على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> بناء</div>
+          <div class="opt"><span class="label">ب</span> هدم طارد للطاقة</div>
+          <div class="opt"><span class="label">ج</span> ماص للطاقة</div>
+          <div class="opt"><span class="label">د</span> دون طاقة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">80. البناء الضوئي مثال على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> طارد للطاقة</div>
+          <div class="opt"><span class="label">ب</span> تحلّل</div>
+          <div class="opt"><span class="label">ج</span> ماص للطاقة</div>
+          <div class="opt"><span class="label">د</span> أكسدة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">81. سلسلة نقل الإلكترون تحدث في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">ب</span> الميتوكوندريا</div>
+          <div class="opt"><span class="label">ج</span> النواة</div>
+          <div class="opt"><span class="label">د</span> الريبوسوم</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">82. الناتج النهائي من سلسلة النقل هو:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> CO₂</div>
+          <div class="opt"><span class="label">ب</span> الماء</div>
+          <div class="opt"><span class="label">ج</span> NADH</div>
+          <div class="opt"><span class="label">د</span> ATP فقط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">83. تخمر العضلات ينتج:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الإيثانول</div>
+          <div class="opt"><span class="label">ب</span> الماء</div>
+          <div class="opt"><span class="label">ج</span> حمض اللاكتيك</div>
+          <div class="opt"><span class="label">د</span> حمض الخليك</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">84. أي العمليات التالية لا تحتاج إلى أكسجين؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> التحلل السكري</div>
+          <div class="opt"><span class="label">ب</span> Krebs</div>
+          <div class="opt"><span class="label">ج</span> سلسلة النقل</div>
+          <div class="opt"><span class="label">د</span> البناء الضوئي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">85. أين يحدث التحلل السكري؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> النواة</div>
+          <div class="opt"><span class="label">ب</span> الرايبوسوم</div>
+          <div class="opt"><span class="label">ج</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">د</span> الميتوكوندريا</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">86. أي المركبات يدخل في دورة Krebs؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> البيروفات مباشرة</div>
+          <div class="opt"><span class="label">ب</span> أسيتيل CoA</div>
+          <div class="opt"><span class="label">ج</span> غلوكوز</div>
+          <div class="opt"><span class="label">د</span> NADPH</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">87. المرحلة التي تنتج أكبر كمية من ATP هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> التحلل السكري</div>
+          <div class="opt"><span class="label">ب</span> دورة Krebs</div>
+          <div class="opt"><span class="label">ج</span> سلسلة نقل الإلكترون</div>
+          <div class="opt"><span class="label">د</span> التخمر</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">88. الكلوروفيل يوجد في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> الميتوكوندريا</div>
+          <div class="opt"><span class="label">ب</span> النواة</div>
+          <div class="opt"><span class="label">ج</span> السيتوبلازم</div>
+          <div class="opt"><span class="label">د</span> الثايلاكويد</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">89. NADPH يستخدم في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> التحلل السكري</div>
+          <div class="opt"><span class="label">ب</span> البناء الضوئي (دورة كالفن)</div>
+          <div class="opt"><span class="label">ج</span> سلسلة النقل</div>
+          <div class="opt"><span class="label">د</span> التخمر</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">90. في البناء الضوئي، ينطلق الأكسجين نتيجة:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> تحلل CO₂</div>
+          <div class="opt"><span class="label">ب</span> تحلل الماء</div>
+          <div class="opt"><span class="label">ج</span> تحلل الغلوكوز</div>
+          <div class="opt"><span class="label">د</span> تكوين ATP</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">91. الغشاء الداخلي للميتوكوندريا يحتوي على:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> إنزيمات التحلل</div>
+          <div class="opt"><span class="label">ب</span> سلسلة النقل</div>
+          <div class="opt"><span class="label">ج</span> الرايبوسومات</div>
+          <div class="opt"><span class="label">د</span> الريبولوز</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">92. أثناء التحلل السكري ينتج:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> غلوكوز</div>
+          <div class="opt"><span class="label">ب</span> بيروفات</div>
+          <div class="opt"><span class="label">ج</span> ماء</div>
+          <div class="opt"><span class="label">د</span> أوكسجين</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">93. ATP يُنتج بصورة مباشرة في:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> سلسلة النقل</div>
+          <div class="opt"><span class="label">ب</span> فسفرة المستوى الركيزي</div>
+          <div class="opt"><span class="label">ج</span> تخمر الكحول</div>
+          <div class="opt"><span class="label">د</span> تخمر اللاكتيك</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">94. وظيفة إنزيم Rubisco هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> تثبيت CO₂</div>
+          <div class="opt"><span class="label">ب</span> تحليل الماء</div>
+          <div class="opt"><span class="label">ج</span> نقل الإلكترون</div>
+          <div class="opt"><span class="label">د</span> تحليل ATP</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">95. في حال تثبيط إنزيم، ينخفض:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> تركيز الركاز</div>
+          <div class="opt"><span class="label">ب</span> معدل التفاعل</div>
+          <div class="opt"><span class="label">ج</span> كمية الماء</div>
+          <div class="opt"><span class="label">د</span> كمية الحرارة</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">96. أي مما يلي يُعدّ خطوة ماصة للطاقة؟</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> التحلل السكري</div>
+          <div class="opt"><span class="label">ب</span> تكوين الرابطة الببتيدية</div>
+          <div class="opt"><span class="label">ج</span> تفكك ATP</div>
+          <div class="opt"><span class="label">د</span> التحلل المائي</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">97. جزيء NADH يعمل كـ:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> مختزل</div>
+          <div class="opt"><span class="label">ب</span> مؤكسد</div>
+          <div class="opt"><span class="label">ج</span> منظم للـ pH</div>
+          <div class="opt"><span class="label">د</span> منشط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">98. ADP يتحول إلى ATP بواسطة:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> عملية الأكسدة</div>
+          <div class="opt"><span class="label">ب</span> الفسفرة</div>
+          <div class="opt"><span class="label">ج</span> الانقسام</div>
+          <div class="opt"><span class="label">د</span> التثبيط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">99. أشكال الطاقة الناتجة عن التنفس الخلوي هي:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> حرارة فقط</div>
+          <div class="opt"><span class="label">ب</span> ATP فقط</div>
+          <div class="opt"><span class="label">ج</span> ATP + حرارة</div>
+          <div class="opt"><span class="label">د</span> ماء فقط</div>
+        </div>
+      </li>
+
+      <li class="q">
+        <div class="qtext">100. عملية نزع الهيدروجين من الجزيئات تمثل:</div>
+        <div class="opts">
+          <div class="opt"><span class="label">أ</span> اختزال</div>
+          <div class="opt"><span class="label">ب</span> بناء</div>
+          <div class="opt"><span class="label">ج</span> أكسدة</div>
+          <div class="opt"><span class="label">د</span> فسفرة</div>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</body>
+</html>
